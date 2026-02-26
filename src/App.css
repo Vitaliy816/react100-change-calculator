@@ -1,1 +1,87 @@
-/* Add your custom css here */
+:root {
+  --bg: #3a688f;
+  --card: rgba(233, 236, 245, 0.6);
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #292929;
+  --muted: #86efac;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.cc-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.cc-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+.cc-title {
+  text-align: center;
+  color: white;
+  margin-bottom: 6px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.cc-divider {
+  border: none;
+  height: 5px;
+  margin: 20px 0 30px 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+}
+
+.cc-input {
+  background: rgba(0, 0, 0, 0.15) !important;
+  border: 1px solid var(--border) !important;
+  color: white !important;
+  border-radius: 12px !important;
+}
+
+.cc-input::placeholder {
+  color: rgba(242, 247, 253, 0.6);
+}
+
+.cc-btn {
+  width: 100%;
+  border-radius: 12px;
+  font-weight: 700;
+  background: #4064d1;
+}
+
+.cc-well {
+  background: rgba(0, 0, 0, 0.12);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--text);
+  text-align: center;
+}
+
+.cc-denom-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  margin: 8px auto 6px;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+}
+
+.cc-denom-value {
+  font-size: 28px;
+  font-weight: 800;
+}
